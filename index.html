@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Abdurrahim Türkmenoğlu · Portfolyo</title>
+<meta name="description" content="Abdurrahim Türkmenoğlu — video ve jenerik tasarımları, grafik tasarım, web gazete tasarımları ve fotoğrafçılık portfolyosu.">
+<meta property="og:title" content="Abdurrahim Türkmenoğlu · Portfolyo">
+<meta property="og:description" content="Abdurrahim Türkmenoğlu — video ve jenerik tasarımları, grafik tasarım, web gazete tasarımları ve fotoğrafçılık portfolyosu.">
+<meta property="og:image" content="assets/img/site/hero-t.webp">
+<meta name="theme-color" content="#0c111d">
+<link rel="icon" href="assets/img/site/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..700&display=swap">
+<style>
+/* Layout: a broadcast monitor — full-bleed hero framed by title-safe marks, then a running order (rundown) that indexes each reel of work below. */
+:root{
+  --bg:#0c111d; --bg-2:#131a2a; --bg-3:#1b2337; --line:#28324b;
+  --fg:#ede6d8; --muted:#959cad; --accent:#e8b862; --accent-ink:#1b1305;
+  --on-image:#f5efe4; --scrim:rgba(7,10,18,.88);
+  --f-display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --f-body:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --gut:max(16px,env(safe-area-inset-left,0px));
+  --gut-r:max(16px,env(safe-area-inset-right,0px));
+  --max:1360px;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
+  --bg:#efeae0; --bg-2:#e6e0d3; --bg-3:#dcd4c4; --line:#cbc1ae;
+  --fg:#121827; --muted:#596074; --accent:#94621a; --accent-ink:#fff8ec; color-scheme:light }}
+:root[data-theme="light"]{
+  --bg:#efeae0; --bg-2:#e6e0d3; --bg-3:#dcd4c4; --line:#cbc1ae;
+  --fg:#121827; --muted:#596074; --accent:#94621a; --accent-ink:#fff8ec; color-scheme:light }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut-r)}
+.mono{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--f-display);font-stretch:118%;line-height:.95;margin:0;text-wrap:balance;font-weight:800;letter-spacing:-.01em}
+
+/* top bar */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--f-display);font-stretch:112%;font-weight:700;font-size:1rem;white-space:nowrap}
+.brand img{width:34px;height:34px;border-radius:6px;background:#fff;object-fit:contain}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{text-decoration:none;padding:8px 12px;border-radius:999px;font-size:.92rem;color:var(--muted);transition:color .2s,background .2s}
+.nav a:hover{color:var(--fg);background:var(--bg-3)}
+.theme-btn{border:1px solid var(--line);background:none;color:var(--fg);width:36px;height:36px;border-radius:50%;cursor:pointer;display:grid;place-items:center;flex:none}
+.theme-btn svg{width:16px;height:16px}
+@media (max-width:760px){.nav a:not(.keep){display:none}.brand span{font-size:.9rem}}
+
+/* hero */
+.hero{position:relative;min-height:min(86svh,820px);display:flex;align-items:flex-end;color:var(--on-image);overflow:hidden;background:#0a0e18}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.04);animation:drift 18s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,18,.35) 0%,rgba(7,10,18,0) 30%,rgba(7,10,18,.25) 55%,var(--scrim) 100%)}
+.safe{position:absolute;inset:clamp(14px,3vw,36px);z-index:2;pointer-events:none}
+.safe i{position:absolute;width:28px;height:28px;border:0 solid rgba(245,239,228,.7)}
+.safe i:nth-child(1){top:0;left:0;border-top-width:2px;border-left-width:2px}
+.safe i:nth-child(2){top:0;right:0;border-top-width:2px;border-right-width:2px}
+.safe i:nth-child(3){bottom:0;left:0;border-bottom-width:2px;border-left-width:2px}
+.safe i:nth-child(4){bottom:0;right:0;border-bottom-width:2px;border-right-width:2px}
+.hud{position:absolute;z-index:3;top:clamp(28px,4.5vw,56px);left:clamp(30px,5vw,64px);right:clamp(30px,5vw,64px);display:flex;justify-content:space-between;gap:12px;color:rgba(245,239,228,.85)}
+.rec{display:flex;align-items:center;gap:8px}
+.rec b{width:9px;height:9px;border-radius:50%;background:#ff4b3e;box-shadow:0 0 10px #ff4b3e;animation:blink 1.6s steps(2,start) infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero .wrap{position:relative;z-index:3;width:100%;padding-block:clamp(90px,14vw,160px) clamp(40px,6vw,72px)}
+.hero .eyebrow{color:var(--accent);margin-bottom:18px}
+.hero h1{font-size:clamp(3rem,10.5vw,9.5rem);font-stretch:125%;text-transform:uppercase;letter-spacing:-.02em}
+.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--on-image)}
+.hero p.lead{max-width:44ch;margin:22px 0 0;font-size:clamp(1rem,1.6vw,1.2rem);color:rgba(245,239,228,.86)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{border-color:rgba(245,239,228,.45);color:var(--on-image);background:rgba(245,239,228,.06)}
+.btn svg{width:16px;height:16px}
+
+/* rundown */
+.rundown{border-bottom:1px solid var(--line)}
+.rundown .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,80px);padding-block:clamp(56px,8vw,110px)}
+.rundown h2{font-size:clamp(1.8rem,3.6vw,3rem)}
+.rundown .intro p{color:var(--muted);max-width:38ch;margin:16px 0 0}
+.ro{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ro a{display:grid;grid-template-columns:3.2rem minmax(0,1fr) auto 1.5rem;align-items:baseline;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s,padding .25s}
+.ro a:hover{background:var(--bg-2);padding-left:14px}
+.ro .slot{color:var(--muted)}
+.ro .t{font-family:var(--f-display);font-stretch:112%;font-weight:700;font-size:clamp(1.05rem,1.9vw,1.45rem);line-height:1.2}
+.ro .c{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ro .arr{color:var(--accent);transition:transform .2s}
+.ro a:hover .arr{transform:translateX(4px)}
+@media (max-width:860px){.rundown .wrap{grid-template-columns:1fr}}
+
+/* sections */
+.sec{padding-block:clamp(64px,9vw,120px);border-bottom:1px solid var(--line);scroll-margin-top:60px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head .mono{color:var(--accent);display:block;margin-bottom:12px}
+.sec-head h2{font-size:clamp(2rem,5.4vw,4.4rem)}
+.sec-head .meta{color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* video reel */
+.reel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:clamp(12px,1.6vw,20px)}
+.clip{position:relative;display:block;width:100%;padding:0;border:0;background:var(--bg-2);border-radius:10px;overflow:hidden;cursor:pointer;aspect-ratio:16/9;color:var(--on-image);text-align:left;font:inherit}
+.clip.lead{grid-column:span 2;grid-row:span 2}
+@media (max-width:760px){.clip.lead{grid-column:auto;grid-row:auto}}
+.clip img,.clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .4s}
+.clip video{opacity:0}
+.clip.playing video{opacity:1}
+.clip:hover img,.clip:hover video{transform:scale(1.035)}
+.clip::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,10,18,.8))}
+.clip .bar{position:absolute;z-index:2;left:14px;right:14px;bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-variant-numeric:tabular-nums}
+.clip .play{position:absolute;z-index:2;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(245,239,228,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(245,239,228,.5);display:grid;place-items:center;transition:transform .25s,background .25s}
+.clip .play svg{width:20px;height:20px;margin-left:3px}
+.clip:hover .play{transform:scale(1.08);background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.clip .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--f-display);font-stretch:125%;font-weight:800;font-size:clamp(2.5rem,6vw,5rem);color:var(--line);background:repeating-linear-gradient(135deg,var(--bg-2) 0 14px,var(--bg-3) 14px 28px)}
+.clip .tag{background:rgba(7,10,18,.6);padding:3px 8px;border-radius:4px}
+
+/* galleries */
+.masonry{columns:3 300px;column-gap:clamp(12px,1.6vw,20px)}
+.masonry.wide{columns:3 260px}
+.masonry .tile{margin-bottom:clamp(12px,1.6vw,20px);break-inside:avoid}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:clamp(12px,1.6vw,20px)}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:clamp(12px,1.6vw,20px)}
+.tile{display:block;width:100%;padding:0;border:0;background:var(--bg-2);border-radius:8px;overflow:hidden;cursor:zoom-in;position:relative}
+.tile img{width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s}
+.tile:hover img{transform:scale(1.03)}
+.logos .tile{aspect-ratio:1;background:#f7f4ee;display:grid;place-items:center;padding:12%}
+.logos .tile img{width:100%;height:100%;object-fit:contain}
+.grid .tile{aspect-ratio:16/9}
+.grid .tile img{height:100%;object-fit:cover}
+.more{display:flex;justify-content:center;margin-top:clamp(24px,3vw,40px)}
+.btn-line{border-color:var(--line);color:var(--fg);background:var(--bg-2)}
+.btn-line:hover{border-color:var(--accent)}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:start}
+.about figure{margin:0;border-radius:10px;overflow:hidden;background:var(--bg-2)}
+.about .txt h2{font-size:clamp(2rem,5vw,4rem);margin-bottom:24px}
+.about .txt p{font-size:clamp(1.05rem,1.5vw,1.25rem);line-height:1.7;max-width:58ch;margin:0}
+.about .sign{margin-top:28px;font-family:var(--f-display);font-stretch:112%;font-weight:700;font-size:1.2rem}
+.kit{margin-top:clamp(36px,5vw,56px);padding-top:24px;border-top:1px solid var(--line)}
+.kit .mono{color:var(--muted);display:block;margin-bottom:14px}
+.kit .tile{max-width:560px}
+@media (max-width:860px){.about{grid-template-columns:1fr}.about figure{max-width:420px}}
+
+/* contact */
+.contact h2{font-size:clamp(2.6rem,9vw,8rem);font-stretch:125%;text-transform:uppercase}
+.contact h2 em{font-style:normal;color:var(--accent)}
+.links{list-style:none;margin:clamp(32px,5vw,56px) 0 0;padding:0;border-top:1px solid var(--line)}
+.links a{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:16px;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .25s,background .2s}
+.links a:hover{padding-left:14px;background:var(--bg-2)}
+.links .n{font-family:var(--f-display);font-stretch:112%;font-weight:700;font-size:clamp(1.3rem,3vw,2rem)}
+.links .h{color:var(--muted);overflow-wrap:anywhere}
+.links .arr{color:var(--accent)}
+@media (max-width:560px){.links a{grid-template-columns:minmax(0,1fr) auto}.links .h{display:none}}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px;color:var(--muted)}
+footer a{text-decoration:none}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,7,12,.96);display:flex;flex-direction:column;color:#f5efe4;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px}
+.lb-stage{flex:1;min-height:0;display:grid;place-items:center;padding:0 clamp(8px,6vw,88px) 20px;position:relative}
+.lb-stage img,.lb-stage video,.lb-stage iframe{max-width:100%;max-height:100%;border-radius:6px;background:#000}
+.lb-stage iframe{width:min(100%,calc((100svh - 140px) * 16 / 9));aspect-ratio:16/9;height:auto;border:0}
+.lb-stage video{max-height:calc(100svh - 120px)}
+.lb button{background:rgba(245,239,228,.1);border:1px solid rgba(245,239,228,.25);color:#f5efe4;border-radius:50%;width:44px;height:44px;cursor:pointer;display:grid;place-items:center}
+.lb button svg{width:18px;height:18px}
+.lb .nx,.lb .pv{position:absolute;top:50%;margin-top:-22px}
+.lb .pv{left:max(10px,env(safe-area-inset-left,0px))}.lb .nx{right:max(10px,env(safe-area-inset-right,0px))}
+@media (max-width:640px){.lb .nx,.lb .pv{top:auto;bottom:24px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/img/site/logo.webp" alt="" width="34" height="34"><span>Abdurrahim Türkmenoğlu</span></a>
+  <nav class="nav" aria-label="Ana menü">
+    <a class="keep" href="#jenerik">İşler</a><a href="#fotograf">Fotoğraf</a><a href="#hakkimda">Hakkımda</a><a class="keep" href="#iletisim">İletişim</a>
+  </nav>
+  <button class="theme-btn" type="button" aria-label="Açık / koyu tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-label="Giriş">
+  <img src="assets/img/site/hero.webp" alt="Antik sütunlar arasında çekilmiş portre" width="2400" height="1600" fetchpriority="high">
+  <div class="safe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="hud mono" aria-hidden="true"><span class="rec"><b></b>REC · 25P</span><span id="tc">TC 00:00:00:00</span></div>
+  <div class="wrap">
+    <div class="eyebrow mono">Video &amp; Jenerik · Grafik · Web Gazete · Fotoğraf</div>
+    <h1>Abdurrahim <span>Türkmenoğlu</span></h1>
+    <p class="lead">Merhaba, ben Abdurrahim. Jenerik ve video kurgusundan haber sitesi tasarımına, logodan fotoğrafa kadar görsel işlerimi burada topladım.</p>
+    <div class="cta"><a class="btn btn-primary" href="#jenerik"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg> Jenerikleri izle</a><a class="btn btn-ghost" href="#iletisim">İletişime geç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<section class="rundown" aria-label="İçindekiler"><div class="wrap">
+  <div class="intro"><span class="mono" style="color:var(--accent)">Yayın akışı</span><h2 style="margin-top:12px">Bu portfolyoda neler var</h2><p>13 video, 124 görsel. Bir bölüme atlamak için tıklayın.</p></div>
+  <ol class="ro"><li><a href="#jenerik"><span class="slot mono">01</span><span class="t">Video ve Jenerik</span><span class="c mono">13 video</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="#grafik"><span class="slot mono">02</span><span class="t">Grafik Tasarımlar</span><span class="c mono">9 iş</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="#gazete"><span class="slot mono">03</span><span class="t">Web Gazete Tasarımlarım</span><span class="c mono">14 iş</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="#gif"><span class="slot mono">04</span><span class="t">Gif Tasarımları</span><span class="c mono">9 iş</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="#logo"><span class="slot mono">05</span><span class="t">Logo Tasarımlarım</span><span class="c mono">5 iş</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="#slayt"><span class="slot mono">06</span><span class="t">Slayt Tasarımları ve İnfografikler</span><span class="c mono">31 iş</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="#fotograf"><span class="slot mono">07</span><span class="t">Vizörden Hayat</span><span class="c mono">46 kare</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="#belgeler"><span class="slot mono">08</span><span class="t">Belgelerim</span><span class="c mono">10 iş</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ol>
+</div></section>
+
+<section class="sec" id="jenerik"><div class="wrap">
+  <div class="sec-head"><div><span class="mono">Hareketli grafik</span><h2>Video ve Jenerik Tasarımlar</h2></div><span class="meta mono">13 video · toplam 00:19:15:22</span></div>
+  <div class="reel"><button class="clip lead" type="button" data-v="0" aria-label="Videoyu oynat: Jenerik 01">
+  <img src="assets/img/video/video-Bvg_G3oqvjo.webp" alt="" loading="eager" width="1600" height="900">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-Bvg_G3oqvjo.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V01</span><span>00:03:06:20</span></span>
+</button>
+<button class="clip" type="button" data-v="1" aria-label="Videoyu oynat: Jenerik 02">
+  <img src="assets/img/video/video-HHCQiWK3Sm5.webp" alt="" loading="eager" width="1600" height="900">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-HHCQiWK3Sm5.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V02</span><span>00:00:10:01</span></span>
+</button>
+<button class="clip" type="button" data-v="2" aria-label="Videoyu oynat: Jenerik 03">
+  <img src="assets/img/video/video-LhNyDv8aK_s.webp" alt="" loading="eager" width="1600" height="900">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-LhNyDv8aK_s.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V03</span><span>00:00:07:04</span></span>
+</button>
+<button class="clip" type="button" data-v="3" aria-label="Videoyu oynat: Jenerik 04">
+  <img src="assets/img/video/video-V3yXzUa772M.webp" alt="" loading="eager" width="1600" height="900">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-V3yXzUa772M.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V04</span><span>00:00:06:23</span></span>
+</button>
+<button class="clip" type="button" data-v="4" aria-label="Videoyu oynat: Jenerik 05">
+  <img src="assets/img/video/video-S2hLz_dnuIZ.webp" alt="" loading="lazy" width="1280" height="720">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-S2hLz_dnuIZ.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V05</span><span>00:01:50:12</span></span>
+</button>
+<button class="clip" type="button" data-v="5" aria-label="Videoyu oynat: Jenerik 06">
+  <img src="assets/img/video/video-VoiIPGPyNMi.webp" alt="" loading="lazy" width="1280" height="720">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-VoiIPGPyNMi.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V06</span><span>00:04:32:16</span></span>
+</button>
+<button class="clip" type="button" data-v="6" aria-label="Videoyu oynat: Jenerik 07">
+  <img src="assets/img/video/video-3oaPveyyKRz.webp" alt="" loading="lazy" width="1600" height="900">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-3oaPveyyKRz.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V07</span><span>00:00:12:18</span></span>
+</button>
+<button class="clip" type="button" data-v="7" aria-label="Videoyu oynat: Jenerik 08">
+  <img src="assets/img/video/video-G7u_5I2uZuG.webp" alt="" loading="lazy" width="1280" height="720">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-G7u_5I2uZuG.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V08</span><span>00:00:19:12</span></span>
+</button>
+<button class="clip" type="button" data-v="8" aria-label="Videoyu oynat: Jenerik 09">
+  <img src="assets/img/video/video--hPatTTKr3y.webp" alt="" loading="lazy" width="1600" height="900">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev--hPatTTKr3y.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V09</span><span>00:00:10:00</span></span>
+</button>
+<button class="clip" type="button" data-v="9" aria-label="Videoyu oynat: Jenerik 10">
+  <img src="assets/img/video/video-U-QqZ7Uf3sK.webp" alt="" loading="lazy" width="1280" height="720">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-U-QqZ7Uf3sK.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V10</span><span>00:00:49:08</span></span>
+</button>
+<button class="clip" type="button" data-v="10" aria-label="Videoyu oynat: Jenerik 11">
+  <img src="assets/img/video/video-Uj_LZHIm5VW.webp" alt="" loading="lazy" width="1600" height="900">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-Uj_LZHIm5VW.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V11</span><span>00:02:11:05</span></span>
+</button>
+<button class="clip" type="button" data-v="11" aria-label="Videoyu oynat: Jenerik 12">
+  <img src="assets/img/video/video-W7_STDqkgBn.webp" alt="" loading="lazy" width="1600" height="900">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-W7_STDqkgBn.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V12</span><span>00:05:31:04</span></span>
+</button>
+<button class="clip" type="button" data-v="12" aria-label="Videoyu oynat: Jenerik 13">
+  <img src="assets/img/video/video-4xhCUG_awk9.webp" alt="" loading="lazy" width="1600" height="1600">
+  <video muted loop playsinline preload="none" data-src="assets/video/prev-4xhCUG_awk9.mp4"></video>
+  <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+  <span class="bar mono"><span class="tag">V13</span><span>00:00:08:00</span></span>
+</button></div>
+</div></section>
+
+<section class="sec" id="grafik"><div class="wrap">
+  <div class="sec-head"><div><span class="mono">Tasarım</span><h2>Grafik Tasarımlar</h2></div><span class="meta mono">9 iş</span></div>
+  <div class="masonry"><button class="tile" type="button" data-g="grafik" data-i="0" aria-label="Grafik Tasarımlar, görsel 1">
+  <img src="assets/img/grafik/grafik-01-t.webp" alt="Grafik Tasarımlar 1" loading="lazy" width="1080" height="1080">
+</button>
+<button class="tile" type="button" data-g="grafik" data-i="1" aria-label="Grafik Tasarımlar, görsel 2">
+  <img src="assets/img/grafik/grafik-02-t.webp" alt="Grafik Tasarımlar 2" loading="lazy" width="1080" height="1080">
+</button>
+<button class="tile" type="button" data-g="grafik" data-i="2" aria-label="Grafik Tasarımlar, görsel 3">
+  <img src="assets/img/grafik/grafik-03-t.webp" alt="Grafik Tasarımlar 3" loading="lazy" width="1080" height="1080">
+</button>
+<button class="tile" type="button" data-g="grafik" data-i="3" aria-label="Grafik Tasarımlar, görsel 4">
+  <img src="assets/img/grafik/grafik-04-t.webp" alt="Grafik Tasarımlar 4" loading="lazy" width="1080" height="1080">
+</button>
+<button class="tile" type="button" data-g="grafik" data-i="4" aria-label="Grafik Tasarımlar, görsel 5">
+  <img src="assets/img/grafik/grafik-05-t.webp" alt="Grafik Tasarımlar 5" loading="lazy" width="1080" height="1080">
+</button>
+<button class="tile" type="button" data-g="grafik" data-i="5" aria-label="Grafik Tasarımlar, görsel 6">
+  <img src="assets/img/grafik/grafik-06-t.webp" alt="Grafik Tasarımlar 6" loading="lazy" width="1800" height="1206">
+</button>
+<button class="tile" type="button" data-g="grafik" data-i="6" aria-label="Grafik Tasarımlar, görsel 7">
+  <img src="assets/img/grafik/grafik-07-t.webp" alt="Grafik Tasarımlar 7" loading="lazy" width="1800" height="1206">
+</button>
+<button class="tile" type="button" data-g="grafik" data-i="7" aria-label="Grafik Tasarımlar, görsel 8">
+  <img src="assets/img/grafik/grafik-08-t.webp" alt="Grafik Tasarımlar 8" loading="lazy" width="1800" height="1090">
+</button>
+<button class="tile" type="button" data-g="grafik" data-i="8" aria-label="Grafik Tasarımlar, görsel 9">
+  <img src="assets/img/grafik/grafik-09-t.webp" alt="Grafik Tasarımlar 9" loading="lazy" width="1800" height="1090">
+</button></div>
+  
+</div></section>
+<section class="sec" id="gazete"><div class="wrap">
+  <div class="sec-head"><div><span class="mono">Tasarım</span><h2>Web Gazete Tasarımlarım</h2></div><span class="meta mono">14 iş</span></div>
+  <div class="masonry"><button class="tile" type="button" data-g="gazete" data-i="0" aria-label="Web Gazete Tasarımlarım, görsel 1">
+  <img src="assets/img/gazete/gazete-01-t.webp" alt="Web Gazete Tasarımlarım 1" loading="lazy" width="342" height="1080">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="1" aria-label="Web Gazete Tasarımlarım, görsel 2">
+  <img src="assets/img/gazete/gazete-02-t.webp" alt="Web Gazete Tasarımlarım 2" loading="lazy" width="344" height="1080">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="2" aria-label="Web Gazete Tasarımlarım, görsel 3">
+  <img src="assets/img/gazete/gazete-03-t.webp" alt="Web Gazete Tasarımlarım 3" loading="lazy" width="344" height="1080">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="3" aria-label="Web Gazete Tasarımlarım, görsel 4">
+  <img src="assets/img/gazete/gazete-04-t.webp" alt="Web Gazete Tasarımlarım 4" loading="lazy" width="344" height="1080">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="4" aria-label="Web Gazete Tasarımlarım, görsel 5">
+  <img src="assets/img/gazete/gazete-05-t.webp" alt="Web Gazete Tasarımlarım 5" loading="lazy" width="345" height="1080">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="5" aria-label="Web Gazete Tasarımlarım, görsel 6">
+  <img src="assets/img/gazete/gazete-06-t.webp" alt="Web Gazete Tasarımlarım 6" loading="lazy" width="343" height="1080">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="6" aria-label="Web Gazete Tasarımlarım, görsel 7">
+  <img src="assets/img/gazete/gazete-07-t.webp" alt="Web Gazete Tasarımlarım 7" loading="lazy" width="1611" height="672">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="7" aria-label="Web Gazete Tasarımlarım, görsel 8">
+  <img src="assets/img/gazete/gazete-08-t.webp" alt="Web Gazete Tasarımlarım 8" loading="lazy" width="1612" height="674">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="8" hidden aria-label="Web Gazete Tasarımlarım, görsel 9">
+  <img src="assets/img/gazete/gazete-09-t.webp" alt="Web Gazete Tasarımlarım 9" loading="lazy" width="1390" height="1074">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="9" hidden aria-label="Web Gazete Tasarımlarım, görsel 10">
+  <img src="assets/img/gazete/gazete-10-t.webp" alt="Web Gazete Tasarımlarım 10" loading="lazy" width="1387" height="1072">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="10" hidden aria-label="Web Gazete Tasarımlarım, görsel 11">
+  <img src="assets/img/gazete/gazete-11-t.webp" alt="Web Gazete Tasarımlarım 11" loading="lazy" width="1387" height="1074">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="11" hidden aria-label="Web Gazete Tasarımlarım, görsel 12">
+  <img src="assets/img/gazete/gazete-12-t.webp" alt="Web Gazete Tasarımlarım 12" loading="lazy" width="1390" height="1074">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="12" hidden aria-label="Web Gazete Tasarımlarım, görsel 13">
+  <img src="assets/img/gazete/gazete-13-t.webp" alt="Web Gazete Tasarımlarım 13" loading="lazy" width="1389" height="1076">
+</button>
+<button class="tile" type="button" data-g="gazete" data-i="13" hidden aria-label="Web Gazete Tasarımlarım, görsel 14">
+  <img src="assets/img/gazete/gazete-14-t.webp" alt="Web Gazete Tasarımlarım 14" loading="lazy" width="1389" height="1076">
+</button></div>
+  <div class="more"><button class="btn btn-line" type="button" data-more="gazete">Tümünü göster (14)</button></div>
+</div></section>
+<section class="sec" id="gif"><div class="wrap">
+  <div class="sec-head"><div><span class="mono">Tasarım</span><h2>Gif Tasarımları</h2></div><span class="meta mono">9 iş</span></div>
+  <div class="masonry"><button class="tile" type="button" data-g="gif" data-i="0" aria-label="Gif Tasarımları, görsel 1">
+  <img src="assets/img/gif/gif-01-t.webp" alt="Gif Tasarımları 1" loading="lazy" width="636" height="100">
+</button>
+<button class="tile" type="button" data-g="gif" data-i="1" aria-label="Gif Tasarımları, görsel 2">
+  <img src="assets/img/gif/gif-02-t.webp" alt="Gif Tasarımları 2" loading="lazy" width="636" height="100">
+</button>
+<button class="tile" type="button" data-g="gif" data-i="2" aria-label="Gif Tasarımları, görsel 3">
+  <img src="assets/img/gif/gif-03-t.webp" alt="Gif Tasarımları 3" loading="lazy" width="1571" height="708">
+</button>
+<button class="tile" type="button" data-g="gif" data-i="3" aria-label="Gif Tasarımları, görsel 4">
+  <img src="assets/img/gif/gif-04-t.webp" alt="Gif Tasarımları 4" loading="lazy" width="1800" height="626">
+</button>
+<button class="tile" type="button" data-g="gif" data-i="4" aria-label="Gif Tasarımları, görsel 5">
+  <img src="assets/img/gif/gif-05-t.webp" alt="Gif Tasarımları 5" loading="lazy" width="550" height="100">
+</button>
+<button class="tile" type="button" data-g="gif" data-i="5" aria-label="Gif Tasarımları, görsel 6">
+  <img src="assets/img/gif/gif-06-t.webp" alt="Gif Tasarımları 6" loading="lazy" width="550" height="100">
+</button>
+<button class="tile" type="button" data-g="gif" data-i="6" aria-label="Gif Tasarımları, görsel 7">
+  <img src="assets/img/gif/gif-07-t.webp" alt="Gif Tasarımları 7" loading="lazy" width="636" height="100">
+</button>
+<button class="tile" type="button" data-g="gif" data-i="7" aria-label="Gif Tasarımları, görsel 8">
+  <img src="assets/img/gif/gif-08-t.webp" alt="Gif Tasarımları 8" loading="lazy" width="636" height="100">
+</button>
+<button class="tile" type="button" data-g="gif" data-i="8" aria-label="Gif Tasarımları, görsel 9">
+  <img src="assets/img/gif/gif-09-t.webp" alt="Gif Tasarımları 9" loading="lazy" width="1122" height="102">
+</button></div>
+  
+</div></section>
+<section class="sec" id="logo"><div class="wrap">
+  <div class="sec-head"><div><span class="mono">Tasarım</span><h2>Logo Tasarımlarım</h2></div><span class="meta mono">5 iş</span></div>
+  <div class="logos"><button class="tile" type="button" data-g="logo" data-i="0" aria-label="Logo Tasarımlarım, görsel 1">
+  <img src="assets/img/logo/logo-01-t.webp" alt="Logo Tasarımlarım 1" loading="lazy" width="500" height="500">
+</button>
+<button class="tile" type="button" data-g="logo" data-i="1" aria-label="Logo Tasarımlarım, görsel 2">
+  <img src="assets/img/logo/logo-02-t.webp" alt="Logo Tasarımlarım 2" loading="lazy" width="1080" height="1080">
+</button>
+<button class="tile" type="button" data-g="logo" data-i="2" aria-label="Logo Tasarımlarım, görsel 3">
+  <img src="assets/img/logo/logo-03-t.webp" alt="Logo Tasarımlarım 3" loading="lazy" width="500" height="500">
+</button>
+<button class="tile" type="button" data-g="logo" data-i="3" aria-label="Logo Tasarımlarım, görsel 4">
+  <img src="assets/img/logo/logo-04-t.webp" alt="Logo Tasarımlarım 4" loading="lazy" width="500" height="500">
+</button>
+<button class="tile" type="button" data-g="logo" data-i="4" aria-label="Logo Tasarımlarım, görsel 5">
+  <img src="assets/img/logo/logo-05-t.webp" alt="Logo Tasarımlarım 5" loading="lazy" width="1024" height="1024">
+</button></div>
+  
+</div></section>
+<section class="sec" id="slayt"><div class="wrap">
+  <div class="sec-head"><div><span class="mono">Tasarım</span><h2>Slayt Tasarımları ve İnfografikler</h2></div><span class="meta mono">31 iş</span></div>
+  <div class="grid"><button class="tile" type="button" data-g="slayt" data-i="0" aria-label="Slayt Tasarımları ve İnfografikler, görsel 1">
+  <img src="assets/img/slayt/slayt-01-t.webp" alt="Slayt Tasarımları ve İnfografikler 1" loading="lazy" width="1800" height="4500">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="1" aria-label="Slayt Tasarımları ve İnfografikler, görsel 2">
+  <img src="assets/img/slayt/slayt-02-t.webp" alt="Slayt Tasarımları ve İnfografikler 2" loading="lazy" width="1800" height="4500">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="2" aria-label="Slayt Tasarımları ve İnfografikler, görsel 3">
+  <img src="assets/img/slayt/slayt-03-t.webp" alt="Slayt Tasarımları ve İnfografikler 3" loading="lazy" width="1800" height="4500">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="3" aria-label="Slayt Tasarımları ve İnfografikler, görsel 4">
+  <img src="assets/img/slayt/slayt-04-t.webp" alt="Slayt Tasarımları ve İnfografikler 4" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="4" aria-label="Slayt Tasarımları ve İnfografikler, görsel 5">
+  <img src="assets/img/slayt/slayt-05-t.webp" alt="Slayt Tasarımları ve İnfografikler 5" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="5" aria-label="Slayt Tasarımları ve İnfografikler, görsel 6">
+  <img src="assets/img/slayt/slayt-06-t.webp" alt="Slayt Tasarımları ve İnfografikler 6" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="6" aria-label="Slayt Tasarımları ve İnfografikler, görsel 7">
+  <img src="assets/img/slayt/slayt-07-t.webp" alt="Slayt Tasarımları ve İnfografikler 7" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="7" aria-label="Slayt Tasarımları ve İnfografikler, görsel 8">
+  <img src="assets/img/slayt/slayt-08-t.webp" alt="Slayt Tasarımları ve İnfografikler 8" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="8" aria-label="Slayt Tasarımları ve İnfografikler, görsel 9">
+  <img src="assets/img/slayt/slayt-09-t.webp" alt="Slayt Tasarımları ve İnfografikler 9" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="9" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 10">
+  <img src="assets/img/slayt/slayt-10-t.webp" alt="Slayt Tasarımları ve İnfografikler 10" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="10" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 11">
+  <img src="assets/img/slayt/slayt-11-t.webp" alt="Slayt Tasarımları ve İnfografikler 11" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="11" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 12">
+  <img src="assets/img/slayt/slayt-12-t.webp" alt="Slayt Tasarımları ve İnfografikler 12" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="12" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 13">
+  <img src="assets/img/slayt/slayt-13-t.webp" alt="Slayt Tasarımları ve İnfografikler 13" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="13" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 14">
+  <img src="assets/img/slayt/slayt-14-t.webp" alt="Slayt Tasarımları ve İnfografikler 14" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="14" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 15">
+  <img src="assets/img/slayt/slayt-15-t.webp" alt="Slayt Tasarımları ve İnfografikler 15" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="15" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 16">
+  <img src="assets/img/slayt/slayt-16-t.webp" alt="Slayt Tasarımları ve İnfografikler 16" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="16" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 17">
+  <img src="assets/img/slayt/slayt-17-t.webp" alt="Slayt Tasarımları ve İnfografikler 17" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="17" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 18">
+  <img src="assets/img/slayt/slayt-18-t.webp" alt="Slayt Tasarımları ve İnfografikler 18" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="18" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 19">
+  <img src="assets/img/slayt/slayt-19-t.webp" alt="Slayt Tasarımları ve İnfografikler 19" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="19" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 20">
+  <img src="assets/img/slayt/slayt-20-t.webp" alt="Slayt Tasarımları ve İnfografikler 20" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="20" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 21">
+  <img src="assets/img/slayt/slayt-21-t.webp" alt="Slayt Tasarımları ve İnfografikler 21" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="21" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 22">
+  <img src="assets/img/slayt/slayt-22-t.webp" alt="Slayt Tasarımları ve İnfografikler 22" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="22" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 23">
+  <img src="assets/img/slayt/slayt-23-t.webp" alt="Slayt Tasarımları ve İnfografikler 23" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="23" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 24">
+  <img src="assets/img/slayt/slayt-24-t.webp" alt="Slayt Tasarımları ve İnfografikler 24" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="24" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 25">
+  <img src="assets/img/slayt/slayt-25-t.webp" alt="Slayt Tasarımları ve İnfografikler 25" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="25" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 26">
+  <img src="assets/img/slayt/slayt-26-t.webp" alt="Slayt Tasarımları ve İnfografikler 26" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="26" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 27">
+  <img src="assets/img/slayt/slayt-27-t.webp" alt="Slayt Tasarımları ve İnfografikler 27" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="27" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 28">
+  <img src="assets/img/slayt/slayt-28-t.webp" alt="Slayt Tasarımları ve İnfografikler 28" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="28" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 29">
+  <img src="assets/img/slayt/slayt-29-t.webp" alt="Slayt Tasarımları ve İnfografikler 29" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="29" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 30">
+  <img src="assets/img/slayt/slayt-30-t.webp" alt="Slayt Tasarımları ve İnfografikler 30" loading="lazy" width="1800" height="1012">
+</button>
+<button class="tile" type="button" data-g="slayt" data-i="30" hidden aria-label="Slayt Tasarımları ve İnfografikler, görsel 31">
+  <img src="assets/img/slayt/slayt-31-t.webp" alt="Slayt Tasarımları ve İnfografikler 31" loading="lazy" width="1800" height="1012">
+</button></div>
+  <div class="more"><button class="btn btn-line" type="button" data-more="slayt">Tümünü göster (31)</button></div>
+</div></section>
+<section class="sec" id="fotograf"><div class="wrap">
+  <div class="sec-head"><div><span class="mono">Fotoğraf</span><h2>Vizörden Hayat</h2></div><span class="meta mono">46 kare</span></div>
+  <div class="masonry wide"><button class="tile" type="button" data-g="fotograf" data-i="0" aria-label="Vizörden Hayat, görsel 1">
+  <img src="assets/img/foto/foto-01-t.webp" alt="Vizörden Hayat 1" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="1" aria-label="Vizörden Hayat, görsel 2">
+  <img src="assets/img/foto/foto-02-t.webp" alt="Vizörden Hayat 2" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="2" aria-label="Vizörden Hayat, görsel 3">
+  <img src="assets/img/foto/foto-03-t.webp" alt="Vizörden Hayat 3" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="3" aria-label="Vizörden Hayat, görsel 4">
+  <img src="assets/img/foto/foto-04-t.webp" alt="Vizörden Hayat 4" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="4" aria-label="Vizörden Hayat, görsel 5">
+  <img src="assets/img/foto/foto-05-t.webp" alt="Vizörden Hayat 5" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="5" aria-label="Vizörden Hayat, görsel 6">
+  <img src="assets/img/foto/foto-06-t.webp" alt="Vizörden Hayat 6" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="6" aria-label="Vizörden Hayat, görsel 7">
+  <img src="assets/img/foto/foto-07-t.webp" alt="Vizörden Hayat 7" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="7" aria-label="Vizörden Hayat, görsel 8">
+  <img src="assets/img/foto/foto-08-t.webp" alt="Vizörden Hayat 8" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="8" aria-label="Vizörden Hayat, görsel 9">
+  <img src="assets/img/foto/foto-09-t.webp" alt="Vizörden Hayat 9" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="9" aria-label="Vizörden Hayat, görsel 10">
+  <img src="assets/img/foto/foto-10-t.webp" alt="Vizörden Hayat 10" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="10" aria-label="Vizörden Hayat, görsel 11">
+  <img src="assets/img/foto/foto-11-t.webp" alt="Vizörden Hayat 11" loading="lazy" width="1600" height="1066">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="11" aria-label="Vizörden Hayat, görsel 12">
+  <img src="assets/img/foto/foto-12-t.webp" alt="Vizörden Hayat 12" loading="lazy" width="1600" height="1066">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="12" aria-label="Vizörden Hayat, görsel 13">
+  <img src="assets/img/foto/foto-13-t.webp" alt="Vizörden Hayat 13" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="13" aria-label="Vizörden Hayat, görsel 14">
+  <img src="assets/img/foto/foto-14-t.webp" alt="Vizörden Hayat 14" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="14" aria-label="Vizörden Hayat, görsel 15">
+  <img src="assets/img/foto/foto-15-t.webp" alt="Vizörden Hayat 15" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="15" hidden aria-label="Vizörden Hayat, görsel 16">
+  <img src="assets/img/foto/foto-16-t.webp" alt="Vizörden Hayat 16" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="16" hidden aria-label="Vizörden Hayat, görsel 17">
+  <img src="assets/img/foto/foto-17-t.webp" alt="Vizörden Hayat 17" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="17" hidden aria-label="Vizörden Hayat, görsel 18">
+  <img src="assets/img/foto/foto-18-t.webp" alt="Vizörden Hayat 18" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="18" hidden aria-label="Vizörden Hayat, görsel 19">
+  <img src="assets/img/foto/foto-19-t.webp" alt="Vizörden Hayat 19" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="19" hidden aria-label="Vizörden Hayat, görsel 20">
+  <img src="assets/img/foto/foto-20-t.webp" alt="Vizörden Hayat 20" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="20" hidden aria-label="Vizörden Hayat, görsel 21">
+  <img src="assets/img/foto/foto-21-t.webp" alt="Vizörden Hayat 21" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="21" hidden aria-label="Vizörden Hayat, görsel 22">
+  <img src="assets/img/foto/foto-22-t.webp" alt="Vizörden Hayat 22" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="22" hidden aria-label="Vizörden Hayat, görsel 23">
+  <img src="assets/img/foto/foto-23-t.webp" alt="Vizörden Hayat 23" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="23" hidden aria-label="Vizörden Hayat, görsel 24">
+  <img src="assets/img/foto/foto-24-t.webp" alt="Vizörden Hayat 24" loading="lazy" width="1800" height="1356">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="24" hidden aria-label="Vizörden Hayat, görsel 25">
+  <img src="assets/img/foto/foto-25-t.webp" alt="Vizörden Hayat 25" loading="lazy" width="1800" height="1356">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="25" hidden aria-label="Vizörden Hayat, görsel 26">
+  <img src="assets/img/foto/foto-26-t.webp" alt="Vizörden Hayat 26" loading="lazy" width="1800" height="1350">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="26" hidden aria-label="Vizörden Hayat, görsel 27">
+  <img src="assets/img/foto/foto-27-t.webp" alt="Vizörden Hayat 27" loading="lazy" width="1800" height="1352">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="27" hidden aria-label="Vizörden Hayat, görsel 28">
+  <img src="assets/img/foto/foto-28-t.webp" alt="Vizörden Hayat 28" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="28" hidden aria-label="Vizörden Hayat, görsel 29">
+  <img src="assets/img/foto/foto-29-t.webp" alt="Vizörden Hayat 29" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="29" hidden aria-label="Vizörden Hayat, görsel 30">
+  <img src="assets/img/foto/foto-30-t.webp" alt="Vizörden Hayat 30" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="30" hidden aria-label="Vizörden Hayat, görsel 31">
+  <img src="assets/img/foto/foto-31-t.webp" alt="Vizörden Hayat 31" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="31" hidden aria-label="Vizörden Hayat, görsel 32">
+  <img src="assets/img/foto/foto-32-t.webp" alt="Vizörden Hayat 32" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="32" hidden aria-label="Vizörden Hayat, görsel 33">
+  <img src="assets/img/foto/foto-33-t.webp" alt="Vizörden Hayat 33" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="33" hidden aria-label="Vizörden Hayat, görsel 34">
+  <img src="assets/img/foto/foto-34-t.webp" alt="Vizörden Hayat 34" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="34" hidden aria-label="Vizörden Hayat, görsel 35">
+  <img src="assets/img/foto/foto-35-t.webp" alt="Vizörden Hayat 35" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="35" hidden aria-label="Vizörden Hayat, görsel 36">
+  <img src="assets/img/foto/foto-36-t.webp" alt="Vizörden Hayat 36" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="36" hidden aria-label="Vizörden Hayat, görsel 37">
+  <img src="assets/img/foto/foto-37-t.webp" alt="Vizörden Hayat 37" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="37" hidden aria-label="Vizörden Hayat, görsel 38">
+  <img src="assets/img/foto/foto-38-t.webp" alt="Vizörden Hayat 38" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="38" hidden aria-label="Vizörden Hayat, görsel 39">
+  <img src="assets/img/foto/foto-39-t.webp" alt="Vizörden Hayat 39" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="39" hidden aria-label="Vizörden Hayat, görsel 40">
+  <img src="assets/img/foto/foto-40-t.webp" alt="Vizörden Hayat 40" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="40" hidden aria-label="Vizörden Hayat, görsel 41">
+  <img src="assets/img/foto/foto-41-t.webp" alt="Vizörden Hayat 41" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="41" hidden aria-label="Vizörden Hayat, görsel 42">
+  <img src="assets/img/foto/foto-42-t.webp" alt="Vizörden Hayat 42" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="42" hidden aria-label="Vizörden Hayat, görsel 43">
+  <img src="assets/img/foto/foto-43-t.webp" alt="Vizörden Hayat 43" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="43" hidden aria-label="Vizörden Hayat, görsel 44">
+  <img src="assets/img/foto/foto-44-t.webp" alt="Vizörden Hayat 44" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="44" hidden aria-label="Vizörden Hayat, görsel 45">
+  <img src="assets/img/foto/foto-45-t.webp" alt="Vizörden Hayat 45" loading="lazy" width="1800" height="1200">
+</button>
+<button class="tile" type="button" data-g="fotograf" data-i="45" hidden aria-label="Vizörden Hayat, görsel 46">
+  <img src="assets/img/foto/foto-46-t.webp" alt="Vizörden Hayat 46" loading="lazy" width="1800" height="1200">
+</button></div>
+  <div class="more"><button class="btn btn-line" type="button" data-more="fotograf">Tümünü göster (46)</button></div>
+</div></section>
+<section class="sec" id="belgeler"><div class="wrap">
+  <div class="sec-head"><div><span class="mono">Tasarım</span><h2>Belgelerim</h2></div><span class="meta mono">10 iş</span></div>
+  <div class="masonry"><button class="tile" type="button" data-g="belgeler" data-i="0" aria-label="Belgelerim, görsel 1">
+  <img src="assets/img/belge/belge-01-t.webp" alt="Belgelerim 1" loading="lazy" width="1800" height="1272">
+</button>
+<button class="tile" type="button" data-g="belgeler" data-i="1" aria-label="Belgelerim, görsel 2">
+  <img src="assets/img/belge/belge-02-t.webp" alt="Belgelerim 2" loading="lazy" width="1200" height="1666">
+</button>
+<button class="tile" type="button" data-g="belgeler" data-i="2" aria-label="Belgelerim, görsel 3">
+  <img src="assets/img/belge/belge-03-t.webp" alt="Belgelerim 3" loading="lazy" width="1190" height="1684">
+</button>
+<button class="tile" type="button" data-g="belgeler" data-i="3" aria-label="Belgelerim, görsel 4">
+  <img src="assets/img/belge/belge-04-t.webp" alt="Belgelerim 4" loading="lazy" width="1190" height="1684">
+</button>
+<button class="tile" type="button" data-g="belgeler" data-i="4" aria-label="Belgelerim, görsel 5">
+  <img src="assets/img/belge/belge-05-t.webp" alt="Belgelerim 5" loading="lazy" width="1536" height="1096">
+</button>
+<button class="tile" type="button" data-g="belgeler" data-i="5" aria-label="Belgelerim, görsel 6">
+  <img src="assets/img/belge/belge-06-t.webp" alt="Belgelerim 6" loading="lazy" width="1800" height="1272">
+</button>
+<button class="tile" type="button" data-g="belgeler" data-i="6" aria-label="Belgelerim, görsel 7">
+  <img src="assets/img/belge/belge-07-t.webp" alt="Belgelerim 7" loading="lazy" width="800" height="566">
+</button>
+<button class="tile" type="button" data-g="belgeler" data-i="7" aria-label="Belgelerim, görsel 8">
+  <img src="assets/img/belge/belge-08-t.webp" alt="Belgelerim 8" loading="lazy" width="1683" height="1190">
+</button>
+<button class="tile" type="button" data-g="belgeler" data-i="8" aria-label="Belgelerim, görsel 9">
+  <img src="assets/img/belge/belge-09-t.webp" alt="Belgelerim 9" loading="lazy" width="1683" height="1190">
+</button>
+<button class="tile" type="button" data-g="belgeler" data-i="9" aria-label="Belgelerim, görsel 10">
+  <img src="assets/img/belge/belge-10-t.webp" alt="Belgelerim 10" loading="lazy" width="1684" height="1190">
+</button></div>
+  
+</div></section>
+
+<section class="sec" id="hakkimda"><div class="wrap about">
+  <figure><img src="assets/img/site/cover-hakkimda.webp" alt="Abdurrahim Türkmenoğlu" width="1080" height="810" loading="lazy"></figure>
+  <div class="txt">
+    <span class="mono" style="color:var(--accent);display:block;margin-bottom:12px">Hakkımda</span>
+    <h2>Özet</h2>
+    <p>Eğitim hayatım ve kazandığım deneyimler, pozisyonunuzun gerektirdiği altyapıyı sağlamıştır. Kendimi geliştirme sürecinde araştırma, öz motivasyon ve girişimcilik gibi alanlarda önemli adımlar attım. İş yaşamında sorumluluk almayı seven, dikkatli ve disiplinli biriyim. Çalışmalarımda istek ve özveriyi ön planda tutarak, başarıya ulaşacağıma inanıyorum.</p>
+    <div class="sign">Abdurrahim Türkmenoğlu</div>
+    <div class="kit"><span class="mono">Kullandığım ekipman</span>
+      <button class="tile" type="button" data-g="kit" data-i="0" aria-label="Ekipman görselini büyüt"><img src="assets/img/ekipman/ekipman-01-t.webp" alt="Kullandığım kamera ve ekipmanlar" loading="lazy" width="1800" height="602"></button>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec contact" id="iletisim"><div class="wrap">
+  <span class="mono" style="color:var(--accent);display:block;margin-bottom:16px">İletişim</span>
+  <h2>Birlikte <em>çalışalım</em></h2>
+  <ul class="links"><li><a href="https://www.instagram.com/tturkmenogllu/" target="_blank" rel="noopener"><span class="n">Instagram</span><span class="h mono">@tturkmenogllu</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="https://www.linkedin.com/in/abdurrahim-t%C3%BCrkmeno%C4%9Flu-743bb2281/" target="_blank" rel="noopener"><span class="n">LinkedIn</span><span class="h mono">Abdurrahim Türkmenoğlu</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="https://x.com/AbdurrahimTrk14" target="_blank" rel="noopener"><span class="n">X</span><span class="h mono">@AbdurrahimTrk14</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a href="https://www.facebook.com/hatayli07" target="_blank" rel="noopener"><span class="n">Facebook</span><span class="h mono">hatayli07</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul>
+</div></section>
+</main>
+
+<footer><div class="wrap mono"><span>© <span id="yr">2026</span> Abdurrahim Türkmenoğlu</span><a href="#top">Başa dön ↑</a></div></footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Önizleme">
+  <div class="lb-top"><span class="lb-cap mono"></span><button class="cl" type="button" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="lb-stage"><button class="pv" type="button" aria-label="Önceki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nx" type="button" aria-label="Sonraki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+<script type="application/json" id="site-data">{"videos":[{"full":null,"embed":"https://www-ccv.adobe.io/v1/player/ccv/Bvg_G3oqvjo/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-Bvg_G3oqvjo.webp","n":1},{"full":"assets/video/HHCQiWK3Sm5.mp4","embed":"https://www-ccv.adobe.io/v1/player/ccv/HHCQiWK3Sm5/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-HHCQiWK3Sm5.webp","n":2},{"full":"assets/video/LhNyDv8aK_s.mp4","embed":"https://www-ccv.adobe.io/v1/player/ccv/LhNyDv8aK_s/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-LhNyDv8aK_s.webp","n":3},{"full":"assets/video/V3yXzUa772M.mp4","embed":"https://www-ccv.adobe.io/v1/player/ccv/V3yXzUa772M/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-V3yXzUa772M.webp","n":4},{"full":null,"embed":"https://www-ccv.adobe.io/v1/player/ccv/S2hLz_dnuIZ/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-S2hLz_dnuIZ.webp","n":5},{"full":null,"embed":"https://www-ccv.adobe.io/v1/player/ccv/VoiIPGPyNMi/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-VoiIPGPyNMi.webp","n":6},{"full":"assets/video/3oaPveyyKRz.mp4","embed":"https://www-ccv.adobe.io/v1/player/ccv/3oaPveyyKRz/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-3oaPveyyKRz.webp","n":7},{"full":"assets/video/G7u_5I2uZuG.mp4","embed":"https://www-ccv.adobe.io/v1/player/ccv/G7u_5I2uZuG/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-G7u_5I2uZuG.webp","n":8},{"full":"assets/video/-hPatTTKr3y.mp4","embed":"https://www-ccv.adobe.io/v1/player/ccv/-hPatTTKr3y/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video--hPatTTKr3y.webp","n":9},{"full":"assets/video/U-QqZ7Uf3sK.mp4","embed":"https://www-ccv.adobe.io/v1/player/ccv/U-QqZ7Uf3sK/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-U-QqZ7Uf3sK.webp","n":10},{"full":null,"embed":"https://www-ccv.adobe.io/v1/player/ccv/Uj_LZHIm5VW/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-Uj_LZHIm5VW.webp","n":11},{"full":null,"embed":"https://www-ccv.adobe.io/v1/player/ccv/W7_STDqkgBn/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-W7_STDqkgBn.webp","n":12},{"full":"assets/video/4xhCUG_awk9.mp4","embed":"https://www-ccv.adobe.io/v1/player/ccv/4xhCUG_awk9/embed?bgcolor=%23000000&api_key=BehancePro2View","poster":"assets/img/video/video-4xhCUG_awk9.webp","n":13}],"galleries":{"grafik":{"title":"Grafik Tasarımlar","items":["assets/img/grafik/grafik-01.webp","assets/img/grafik/grafik-02.webp","assets/img/grafik/grafik-03.webp","assets/img/grafik/grafik-04.webp","assets/img/grafik/grafik-05.webp","assets/img/grafik/grafik-06.webp","assets/img/grafik/grafik-07.webp","assets/img/grafik/grafik-08.webp","assets/img/grafik/grafik-09.webp"]},"gazete":{"title":"Web Gazete Tasarımlarım","items":["assets/img/gazete/gazete-01.webp","assets/img/gazete/gazete-02.webp","assets/img/gazete/gazete-03.webp","assets/img/gazete/gazete-04.webp","assets/img/gazete/gazete-05.webp","assets/img/gazete/gazete-06.webp","assets/img/gazete/gazete-07.webp","assets/img/gazete/gazete-08.webp","assets/img/gazete/gazete-09.webp","assets/img/gazete/gazete-10.webp","assets/img/gazete/gazete-11.webp","assets/img/gazete/gazete-12.webp","assets/img/gazete/gazete-13.webp","assets/img/gazete/gazete-14.webp"]},"gif":{"title":"Gif Tasarımları","items":["assets/img/gif/gif-01.webp","assets/img/gif/gif-02.webp","assets/img/gif/gif-03.webp","assets/img/gif/gif-04.webp","assets/img/gif/gif-05.webp","assets/img/gif/gif-06.webp","assets/img/gif/gif-07.webp","assets/img/gif/gif-08.webp","assets/img/gif/gif-09.webp"]},"logo":{"title":"Logo Tasarımlarım","items":["assets/img/logo/logo-01.webp","assets/img/logo/logo-02.webp","assets/img/logo/logo-03.webp","assets/img/logo/logo-04.webp","assets/img/logo/logo-05.webp"]},"slayt":{"title":"Slayt Tasarımları ve İnfografikler","items":["assets/img/slayt/slayt-01.webp","assets/img/slayt/slayt-02.webp","assets/img/slayt/slayt-03.webp","assets/img/slayt/slayt-04.webp","assets/img/slayt/slayt-05.webp","assets/img/slayt/slayt-06.webp","assets/img/slayt/slayt-07.webp","assets/img/slayt/slayt-08.webp","assets/img/slayt/slayt-09.webp","assets/img/slayt/slayt-10.webp","assets/img/slayt/slayt-11.webp","assets/img/slayt/slayt-12.webp","assets/img/slayt/slayt-13.webp","assets/img/slayt/slayt-14.webp","assets/img/slayt/slayt-15.webp","assets/img/slayt/slayt-16.webp","assets/img/slayt/slayt-17.webp","assets/img/slayt/slayt-18.webp","assets/img/slayt/slayt-19.webp","assets/img/slayt/slayt-20.webp","assets/img/slayt/slayt-21.webp","assets/img/slayt/slayt-22.webp","assets/img/slayt/slayt-23.webp","assets/img/slayt/slayt-24.webp","assets/img/slayt/slayt-25.webp","assets/img/slayt/slayt-26.webp","assets/img/slayt/slayt-27.webp","assets/img/slayt/slayt-28.webp","assets/img/slayt/slayt-29.webp","assets/img/slayt/slayt-30.webp","assets/img/slayt/slayt-31.webp"]},"fotograf":{"title":"Vizörden Hayat","items":["assets/img/foto/foto-01.webp","assets/img/foto/foto-02.webp","assets/img/foto/foto-03.webp","assets/img/foto/foto-04.webp","assets/img/foto/foto-05.webp","assets/img/foto/foto-06.webp","assets/img/foto/foto-07.webp","assets/img/foto/foto-08.webp","assets/img/foto/foto-09.webp","assets/img/foto/foto-10.webp","assets/img/foto/foto-11.webp","assets/img/foto/foto-12.webp","assets/img/foto/foto-13.webp","assets/img/foto/foto-14.webp","assets/img/foto/foto-15.webp","assets/img/foto/foto-16.webp","assets/img/foto/foto-17.webp","assets/img/foto/foto-18.webp","assets/img/foto/foto-19.webp","assets/img/foto/foto-20.webp","assets/img/foto/foto-21.webp","assets/img/foto/foto-22.webp","assets/img/foto/foto-23.webp","assets/img/foto/foto-24.webp","assets/img/foto/foto-25.webp","assets/img/foto/foto-26.webp","assets/img/foto/foto-27.webp","assets/img/foto/foto-28.webp","assets/img/foto/foto-29.webp","assets/img/foto/foto-30.webp","assets/img/foto/foto-31.webp","assets/img/foto/foto-32.webp","assets/img/foto/foto-33.webp","assets/img/foto/foto-34.webp","assets/img/foto/foto-35.webp","assets/img/foto/foto-36.webp","assets/img/foto/foto-37.webp","assets/img/foto/foto-38.webp","assets/img/foto/foto-39.webp","assets/img/foto/foto-40.webp","assets/img/foto/foto-41.webp","assets/img/foto/foto-42.webp","assets/img/foto/foto-43.webp","assets/img/foto/foto-44.webp","assets/img/foto/foto-45.webp","assets/img/foto/foto-46.webp"]},"belgeler":{"title":"Belgelerim","items":["assets/img/belge/belge-01.webp","assets/img/belge/belge-02.webp","assets/img/belge/belge-03.webp","assets/img/belge/belge-04.webp","assets/img/belge/belge-05.webp","assets/img/belge/belge-06.webp","assets/img/belge/belge-07.webp","assets/img/belge/belge-08.webp","assets/img/belge/belge-09.webp","assets/img/belge/belge-10.webp"]},"kit":{"title":"Ekipmanlarım","items":["assets/img/ekipman/ekipman-01.webp"]}}}</script>
+<script>
+(()=>{
+const D=JSON.parse(document.getElementById('site-data').textContent);
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* theme toggle */
+const root=document.documentElement, tb=$('.theme-btn');
+try{const t=localStorage.getItem('theme'); if(t) root.dataset.theme=t;}catch(e){}
+tb&&tb.addEventListener('click',()=>{const dark=root.dataset.theme? root.dataset.theme==='dark' : !matchMedia('(prefers-color-scheme: light)').matches; root.dataset.theme=dark?'light':'dark'; try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}});
+/* hero timecode, 25 fps */
+const tcEl=$('#tc'); if(tcEl&&!reduce){const t0=performance.now(),p=n=>String(n).padStart(2,'0');(function f(){const fr=Math.floor((performance.now()-t0)/40),s=Math.floor(fr/25);tcEl.textContent='TC '+p(Math.floor(s/3600))+':'+p(Math.floor(s/60)%60)+':'+p(s%60)+':'+p(fr%25);requestAnimationFrame(f)})();}
+/* hover previews */
+const canHover=matchMedia('(hover:hover)').matches;
+$$('.clip').forEach(c=>{const v=$('video',c); if(!v||!canHover||reduce) return;
+  c.addEventListener('mouseenter',()=>{if(!v.src) v.src=v.dataset.src; v.play().then(()=>c.classList.add('playing')).catch(()=>{});});
+  c.addEventListener('mouseleave',()=>{v.pause(); c.classList.remove('playing');});});
+/* show more */
+$$('[data-more]').forEach(b=>b.addEventListener('click',()=>{$$('[data-g="'+b.dataset.more+'"][hidden]').forEach(t=>t.hidden=false); b.parentElement.remove();}));
+/* lightbox */
+const lb=$('#lb'), stage=$('.lb-stage',lb), cap=$('.lb-cap',lb); let cur=null, last=null;
+function render(){stage.querySelectorAll('img,video,iframe,a.ext').forEach(n=>n.remove());
+  if(cur.type==='v'){const v=D.videos[cur.i]; cap.textContent='V'+String(v.n).padStart(2,'0')+'  ·  '+(cur.i+1)+' / '+D.videos.length;
+    if(v.full){const el=document.createElement('video'); el.src=v.full; el.poster=v.poster; el.controls=true; el.autoplay=true; el.playsInline=true; stage.prepend(el);}
+    else{const f=document.createElement('iframe'); f.src=v.embed; f.allow='autoplay; fullscreen'; f.allowFullscreen=true; f.title='Video'; stage.prepend(f);}
+  } else {const g=D.galleries[cur.g]; const img=document.createElement('img'); img.src=g.items[cur.i]; img.alt=g.title+' '+(cur.i+1); stage.prepend(img); cap.textContent=g.title+'  ·  '+(cur.i+1)+' / '+g.items.length;}
+  const n=cur.type==='v'?D.videos.length:D.galleries[cur.g].items.length; $('.pv',lb).hidden=$('.nx',lb).hidden=n<2;}
+function open(o,from){cur=o; last=from; lb.hidden=false; document.body.style.overflow='hidden'; render(); $('.cl',lb).focus();}
+function close(){lb.hidden=true; stage.querySelectorAll('img,video,iframe').forEach(n=>n.remove()); document.body.style.overflow=''; last&&last.focus();}
+function step(d){const n=cur.type==='v'?D.videos.length:D.galleries[cur.g].items.length; cur.i=(cur.i+d+n)%n; render();}
+$$('.clip').forEach(c=>c.addEventListener('click',()=>open({type:'v',i:+c.dataset.v},c)));
+$$('.tile[data-g]').forEach(t=>t.addEventListener('click',()=>open({type:'g',g:t.dataset.g,i:+t.dataset.i},t)));
+$('.cl',lb).addEventListener('click',close); $('.pv',lb).addEventListener('click',()=>step(-1)); $('.nx',lb).addEventListener('click',()=>step(1));
+lb.addEventListener('click',e=>{if(e.target===stage) close();});
+addEventListener('keydown',e=>{if(lb.hidden) return; if(e.key==='Escape') close(); if(e.key==='ArrowRight') step(1); if(e.key==='ArrowLeft') step(-1);});
+let sx=null; stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true}); stage.addEventListener('touchend',e=>{if(sx==null) return; const dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50) step(dx<0?1:-1); sx=null;});
+$('#yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
